@@ -27,7 +27,7 @@ window.SITE = {
     {
       no: "#1", type: "point", tentative: true,
       name: "北海道シングルスカップ",
-      date: "2027-05-15", venue: "栗夢広場", area: "夕張郡栗山町",
+      date: "2027-05-16", venue: "栗夢広場", area: "夕張郡栗山町",
       map: "栗夢広場 栗山町",
       points: ["ポイントがつく大会", "個人戦", "定員64名・先着順"],
     },
